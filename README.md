@@ -1,6 +1,6 @@
 # sticker-bot
 
-[![Translate README](https://img.shields.io/badge/Translate-English-blue?logo=googletranslate)](https://translate.google.com/translate?sl=pt&tl=en&u=https%3A%2F%2Fgithub.com%2FBrendaL0pes%2Fsticker-bot%2Fblob%2Fmain%2FREADME.md)
+[![Read in English](https://img.shields.io/badge/Read-English-blue)](README.en.md)
 
 Bot FastAPI para WhatsApp Cloud API. Recebe imagens e vídeos, remove o fundo de
 imagens estáticas com `rembg`, converte GIFs/vídeos curtos em WebP animado com
